@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Peringatan Penipuan - ShortPro</title>
+    <style>
+        body { 
+            font-family: Arial, sans-serif; 
+            text-align: center; 
+            background-color: #f4f4f9; 
+            margin: 0; 
+            padding: 20px; 
+        }
+        .warning-box { 
+            background-color: #ff0000; 
+            color: white; 
+            padding: 20px; 
+            border-radius: 8px; 
+            font-size: 1.2em;
+            font-weight: bold; 
+            margin-bottom: 20px; 
+            box-shadow: 0 4px 6px rgba(0,0,0,0.2);
+        }
+        .content-box { 
+            background-color: white; 
+            padding: 30px; 
+            border-radius: 8px; 
+            box-shadow: 0 0 15px rgba(0,0,0,0.1); 
+            max-width: 500px; 
+            margin: 0 auto; 
+        }
+        h1 { color: #333; }
+        .promo-text {
+            font-size: 1.1em;
+            color: #444;
+            margin-bottom: 20px;
+        }
+        ul {
+            text-align: left;
+            background-color: #f9f9f9;
+            padding: 20px 40px;
+            border-radius: 8px;
+            border-left: 5px solid #ffaa00;
+        }
+        li { margin-bottom: 10px; }
+        .fake-btn { 
+            display: inline-block; 
+            background-color: #28a745; 
+            color: white; 
+            padding: 12px 24px; 
+            text-decoration: none; 
+            border-radius: 5px; 
+            font-weight: bold;
+            margin: 10px; 
+            cursor: pointer; 
+            border: none;
+            width: 80%;
+            max-width: 250px;
+        }
+        .fake-btn:hover { background-color: #218838; }
+        .footer { 
+            margin-top: 30px; 
+            font-size: 0.9em; 
+            color: #666; 
+            border-top: 1px solid #ddd;
+            padding-top: 15px;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="warning-box">
+        ⚠ PERHATIAN ⚠<br><br>
+        Situs ini dibuat oleh Yoga sebagai CONTOH EDUKASI.<br>
+        Pesan berantai mengenai aplikasi "ShortPro" adalah PENIPUAN (SCAM)!
+    </div>
+
+    <div class="content-box">
+        <h1>ShortPro</h1>
+        <p class="promo-text"><strong>(Ini adalah contoh pesan tiruan yang dipakai penipu)</strong></p>
+        
+        <p>Teman-teman, mau gabung ke ShortPro seperti saya?</p>
+        <ul>
+            <li>Kunjungi situs ini lalu instal app (tersedia untuk Android/IOS).</li>
+            <li>Pada saat daftar masukkan kode undangan saya: <strong>F34155211</strong></li>
+            <li>Setelah login, setiap hari bisa klaim hadiah koin!</li>
+        </ul>
+        <p><em>"Mau dapat lebih banyak koin? Cukup ikut mendukung drama pendek/mendukung AI dan koin bisa didapat dengan mudah!"</em></p>
+
+        <!-- Tombol ini aman, hanya memunculkan pop-up peringatan -->
+        <button class="fake-btn" onclick="alert('⛔ STOP! Ini adalah peringatan dari Yoga.\\n\\nJika ini situs penipu yang asli, tombol ini akan memaksa HP Anda mengunduh file APK yang berisi VIRUS atau MALWARE pencuri data perbankan Anda. Jangan pernah unduh aplikasi di luar Play Store!')">Download Android</button>
+        <br>
+        <button class="fake-btn" onclick="alert('⛔ STOP! Ini adalah peringatan dari Yoga.\\n\\nDi situs scam yang asli, tombol ini akan menanamkan Profil Konfigurasi berbahaya di iPhone Anda untuk meretas dan mencuri data privasi. Selalu waspada!')">Download iOS</button>
+    </div>
+
+    <div class="footer">
+        Dibuat oleh <strong>Yoga Januar Ramadhan</strong>.<br>
+        Halaman ini 100% aman dan dirancang hanya untuk memberi edukasi agar keluarga dan teman-teman tidak menjadi korban pencurian data atau money game.
+    </div>
+
+</body>
+</html>
